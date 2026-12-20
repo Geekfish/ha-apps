@@ -1,5 +1,5 @@
 name: Inky Now Playing
-version: "0.2.0"
+version: "0.2.1"
 slug: inky_now_playing
 description: Render album covers and track details for the Inky Frame 7.3″ Spectra.
 image: ghcr.io/geekfish/inky-now-playing

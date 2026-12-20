@@ -38,6 +38,15 @@ If the frame cannot reach the address, check the mapped port and open
 is running. Check the **Log** tab for player, artwork or broker errors.
 The last published picture stays available during a temporary outage.
 
+If **MQTT discovery** fails, check whether Mosquitto's log confirms it
+sent service information to Supervisor. A running broker can still be
+missing from service discovery. Restarting Mosquitto registers it again
+but briefly disconnects all MQTT clients. Inky retries automatically.
+
+Each published frame has one log entry. `ready_ms` measures time from
+complete player metadata to a downloadable PNG. `ack_ms` includes the
+broker acknowledgement. Both include time spent waiting for retries.
+
 Frame URLs are accessible without login on the local network. Keep the
 HTTP port private. The app obtains its API and broker credentials from
 the Supervisor.
