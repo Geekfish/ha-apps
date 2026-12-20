@@ -30,7 +30,9 @@ address over MQTT. The frame downloads the finished image.
 
 Listen to `inky/preview/artwork` in the MQTT integration and play a track.
 The retained message contains the title on the first line and the PNG
-address on the second. Open the address from another device on the LAN.
+address on the second. When available, the third line identifies the recording
+so the frame can match it to playback timing even when titles repeat.
+Open the address from another device on the LAN.
 The 800 × 480 image is rotated clockwise for the panel.
 
 If the frame cannot reach the address, check the mapped port and open
