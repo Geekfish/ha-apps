@@ -1,0 +1,22 @@
+name: Inky Now Playing
+version: "0.2.0"
+slug: inky_now_playing
+description: Render album covers and track details for the Inky Frame 7.3″ Spectra.
+image: ghcr.io/geekfish/inky-now-playing
+arch:
+  - aarch64
+stage: experimental
+boot: manual
+homeassistant_api: true
+services:
+  - mqtt:need
+ports:
+  8099/tcp: 8099
+options:
+  theme: adaptive
+  topic: inky/preview/artwork
+schema:
+  player: 'match(^media_player\.[a-z0-9_]+$)'
+  public_url: 'match(^http://[a-z0-9.-]+(:[0-9]{1,5})?/?$)'
+  theme: list(adaptive|accent|classic)
+  topic: 'match(^[^#+\x00]+$)'

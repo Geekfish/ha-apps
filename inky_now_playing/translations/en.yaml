@@ -1,0 +1,15 @@
+configuration:
+  player:
+    name: Media player
+    description: Entity ID of the player that supplies track details and artwork.
+  public_url:
+    name: Frame download address
+    description: LAN address of Home Assistant with the mapped HTTP port, for example http://192.168.1.10:8099.
+  theme:
+    name: Theme
+    description: Adaptive uses a background from the cover. Accent and Classic use white.
+  topic:
+    name: Artwork MQTT topic
+    description: Use inky/preview/artwork while testing. Only one publisher should use this topic.
+network:
+  8099/tcp: Frame downloads (HTTP)
