@@ -35,6 +35,11 @@ so the frame can match it to playback timing even when titles repeat.
 Open the address from another device on the LAN.
 The 800 × 480 image is rotated clockwise for the panel.
 
+For a frame with playback timing, use the matching automation version.
+From 1.0.0 the recording ID also accounts for title, artist and album
+because some players reuse one stream ID. After upgrading from 0.3.0,
+update the timing automation and run it once to replace the retained message.
+
 If the frame cannot reach the address, check the mapped port and open
 `/health` at the same address. A successful response means the HTTP server
 is running. Check the **Log** tab for player, artwork or broker errors.

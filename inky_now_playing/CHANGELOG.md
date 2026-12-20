@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0
+
+- Distinguish songs on players such as Sonos that reuse a stream ID across
+  albums. Update the playback timing automation alongside the app so both
+  messages identify the same recording. Run the automation once after updating.
+
 ## 0.3.0
 
 - Distinguish recordings with the same title when the player supplies a media ID.
